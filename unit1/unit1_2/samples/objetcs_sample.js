@@ -1,4 +1,4 @@
-const user = {
+  user = {
   name: "admin",
   role: "user"
 };
